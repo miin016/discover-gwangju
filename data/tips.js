@@ -241,7 +241,7 @@ const GOOD_TO_KNOW = [
   {
     name: { en: "Weather", ko: "날씨" },
     text: {
-      en: "January averages 1.7°C and August 27.3°C (2023). Bring a warm coat in winter and an umbrella in summer. Spring and autumn are best for walking.",
+      en: "In 2023, the average temperature was 1.7°C in January and 27.3°C in August. Bring a warm coat in winter and an umbrella in summer. Spring and autumn are best for walking.",
       ko: "2023년 평균 기온은 1월 1.7℃, 8월 27.3℃였습니다. 겨울에는 따뜻한 외투를, 여름에는 우산을 챙기세요. 걷기에는 봄과 가을이 좋습니다.",
     },
   },
@@ -272,6 +272,7 @@ const TIPS_SOURCES = [
   ["Korea.kr: KTX and SRT become one service (Korean)", "대한민국 정책브리핑: KTX·SRT 통합 운행", "https://www.korea.kr/news/policyNewsView.do?newsId=148970889"],
   ["KORAIL for foreign visitors", "코레일 외국인 예매 누리집", "https://www.korail.com/global/eng/main"],
   ["Gwangju metro: fares", "광주교통공사: 운임", "https://www.grtc.co.kr/subwayeng/contents/fareSystem"],
+  ["Gwangju metro: first and last trains (Korean)", "광주교통공사: 열차시각표", "https://www.grtc.co.kr/subway/contents/directionOfSotae"],
   ["Gwangju bus: fares and transfers (Korean)", "전남광주통합특별시 버스정보: 요금과 환승", "https://bus.jeonnam-gwangju.go.kr/guide/trafficfare/trafficFare"],
   ["Gwangju: traffic information", "광주: 교통 정보", "https://www.gwangju.go.kr/eng/contentsView.do?pageId=eng31"],
   ["Gwangju: weather", "광주: 날씨", "https://www.gwangju.go.kr/eng/contentsView.do?pageId=eng24"],

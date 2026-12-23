@@ -140,7 +140,7 @@ GUIDES["may18-square"] = {
   story: [
     {
       en: "Take a look around. It’s peaceful here now, isn’t it? But back in May 1980, something life-changing happened right on this spot.",
-      ko: "한번 둘러보세요. 지금은 참 평화롭죠? 하지만 1980년 5월, 바로 이 자리에서 삶을 바꿔 놓은 일이 일어났어요.",
+      ko: "한번 둘러보세요. 지금은 참 평화롭죠? 하지만 1980년 5월, 바로 이 자리에서 많은 사람의 삶을 바꿔 놓은 일이 일어났어요.",
     },
     {
       en: "In 1979, Korea’s longtime president, Park Chung-hee, was assassinated. People across the country hoped for democracy. But instead, an army general named Chun Doo-hwan seized power. On May 17, 1980, martial law was extended to the whole country. Universities were shut down, and political activity was banned.",
@@ -220,7 +220,7 @@ GUIDES["may18-square"] = {
       name: { en: "May 18 Archives", ko: "5·18민주화운동기록관" },
       text: {
         en: "A free museum at 221 Geumnam-ro that keeps the records listed by UNESCO. It stands on the street where citizens marched in May 1980. Open 9 a.m. to 6 p.m., closed Mondays.",
-        ko: "유네스코 세계기록유산에 오른 기록물을 보관하는 무료 전시관입니다. 1980년 5월 시민들이 행진한 금남로 221번지에 있습니다. 09:00~18:00, 월요일 휴관",
+        ko: "유네스코 세계기록유산에 오른 기록물을 보관하는 무료 전시관입니다. 주소는 금남로 221이고, 1980년 5월 시민들이 행진한 거리에 있습니다. 09:00~18:00, 월요일 휴관",
       },
       photo: {
         src: "images/may18-archives.jpg",
@@ -248,10 +248,10 @@ GUIDES["may18-square"] = {
       },
     },
     {
-      q: { en: "What does “5·18” mean?", ko: "외국인에게 “5·18”을 어떻게 설명할까요?" },
+      q: { en: "What does “5·18” mean?", ko: "“5·18”은 무슨 뜻인가요?" },
       a: {
         en: "It is the date, May 18. Koreans often name important events after the day they happened. It is read “o-il-pal” (오일팔).",
-        ko: "5월 18일이라는 날짜입니다. 한국에서는 중요한 사건을 일어난 날짜로 부르는 일이 많다고 덧붙이면 이해하기 쉽습니다.",
+        ko: "5월 18일이라는 날짜입니다. 한국에서는 중요한 사건을 일어난 날짜로 부르는 일이 많습니다. ‘오일팔’이라고 읽습니다.",
       },
     },
     {

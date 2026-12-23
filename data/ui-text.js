@@ -109,7 +109,7 @@ const UI_TEXT = {
   exploreTitle: { en: "Explore Gwangju", ko: "광주 둘러보기" },
   explorePageTitle: { en: "Explore: Discover Gwangju", ko: "관광지: Discover Gwangju" },
   exploreText: {
-    en: "Five places that tell the story of the city, from the square where citizens stood up for democracy to the mountain above it all.",
+    en: "Five places that tell the story of the city, from the square where citizens stood up for democracy to the mountain that overlooks it.",
     ko: "시민들이 민주주의를 지킨 광장부터 도시를 내려다보는 산까지, 광주를 보여 주는 다섯 곳입니다.",
   },
   exploreJump: { en: "Jump to a place", ko: "관광지 바로 가기" },
@@ -160,7 +160,7 @@ const UI_TEXT = {
   phrasesTitle: { en: "A little Korean", ko: "간단한 한국어" },
   phrasesText: {
     en: "Even one word makes people smile. Read the second line aloud.",
-    ko: "외국인 여행자를 위한 표현입니다. 둘째 줄은 소리 나는 대로 적은 것입니다.",
+    ko: "한마디만 해도 반가워합니다. 둘째 줄은 소리 나는 대로 적은 것이니 따라 읽어 보세요.",
   },
   listen: { en: "Listen", ko: "듣기" },
   taxiTitle: { en: "Show this to a taxi driver", ko: "택시 기사에게 보여 주세요" },

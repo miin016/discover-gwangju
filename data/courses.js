@@ -126,7 +126,7 @@ const COURSES = [
         photo: sightPhoto("acc", 1),
         next: {
           en: "Walk across the stream to Yangnim, 1.2 km, about 17 minutes. Stop for lunch on the way.",
-          ko: "천을 건너 양림동까지 1.2km, 걸어서 17분쯤. 가는 길에 점심을 드세요.",
+          ko: "광주천을 건너 양림동까지 1.2km, 걸어서 17분쯤. 가는 길에 점심을 드세요.",
         },
       },
       {

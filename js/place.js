@@ -217,6 +217,13 @@ if (place) {
     en: `${place.name.en}: Discover Gwangju`,
     ko: `${place.name.ko}: Discover Gwangju`,
   });
+
+  // 검색엔진이 관광지 5곳을 서로 다른 페이지로 알아보게 설명과 대표 주소를 넣습니다.
+  setText(document.querySelector('meta[name="description"]'), place.summary, "content");
+  const canonical = make("link");
+  canonical.rel = "canonical";
+  canonical.href = `https://miin016.github.io/discover-gwangju/place.html?id=${place.id}`;
+  document.head.append(canonical);
 }
 
 if (place && guide) {

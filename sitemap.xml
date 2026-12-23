@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 검색엔진에 알려 주는 페이지 목록. 페이지를 새로 만들면 한 줄 더하고, 내용을 고치면 lastmod 날짜를 바꿉니다. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://miin016.github.io/discover-gwangju/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://miin016.github.io/discover-gwangju/explore.html</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://miin016.github.io/discover-gwangju/place.html?id=may18-square</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://miin016.github.io/discover-gwangju/place.html?id=acc</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://miin016.github.io/discover-gwangju/place.html?id=yangnim</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://miin016.github.io/discover-gwangju/place.html?id=mudeungsan</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://miin016.github.io/discover-gwangju/place.html?id=jeonil245</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://miin016.github.io/discover-gwangju/courses.html</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://miin016.github.io/discover-gwangju/map.html</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://miin016.github.io/discover-gwangju/tips.html</loc><lastmod>2026-12-23</lastmod></url>
+</urlset>

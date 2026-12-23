@@ -42,7 +42,7 @@ GUIDES.mudeungsan = {
     {
       name: { en: "Trail entry", ko: "입산 시간" },
       text: {
-        en: "4 a.m. to 4 p.m. from December to February, 4 a.m. to 5 p.m. from March to November. After that, you cannot start up a trail.",
+        en: "4 a.m. to 4 p.m. from December to February, 4 a.m. to 5 p.m. from March to November. After that, you cannot enter the trails.",
         ko: "12~2월 04:00~16:00, 3~11월 04:00~17:00. 이 시간이 지나면 탐방로에 들어갈 수 없습니다.",
       },
     },

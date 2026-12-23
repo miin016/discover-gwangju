@@ -27,7 +27,7 @@ GUIDES.yangnim = {
   short: [
     {
       en: "Welcome to Yangnim, an old neighborhood just across the stream from downtown Gwangju. In 1904, Western missionaries settled here and opened a church, schools, and a hospital.",
-      ko: "광주 시내에서 천만 건너면 나오는 오래된 동네, 양림동에 오신 걸 환영해요. 1904년 서양 선교사들이 이곳에 자리를 잡고 교회와 학교, 병원을 열었어요.",
+      ko: "광주 시내에서 광주천을 건너면 나오는 오래된 동네, 양림동에 오신 걸 환영해요. 1904년 서양 선교사들이 이곳에 자리를 잡고 교회와 학교, 병원을 열었어요.",
     },
     {
       en: "Their gray brick buildings still stand near old Korean houses, called hanok.",
@@ -229,7 +229,7 @@ GUIDES.yangnim = {
       q: { en: "Are there guided walks?", ko: "해설사와 함께 걸을 수 있나요?" },
       a: {
         en: "Free guided walks run for groups of five or more, all year from 9 a.m. to 6 p.m. Apply at least one week ahead. Ask about English when you call 062-607-2322.",
-        ko: "다섯 명 이상이면 무료 도보 해설을 신청할 수 있습니다. 연중 09:00~18:00에 진행하고, 적어도 일주일 전에 신청해야 합니다. 문의: 062-607-2322",
+        ko: "다섯 명 이상이면 무료 도보 해설을 신청할 수 있습니다. 연중 09:00~18:00에 진행하고, 적어도 일주일 전에 신청해야 합니다. 영어 해설이 되는지는 062-607-2322로 문의해 주세요.",
       },
       link: {
         text: { en: "How to apply (Korean)", ko: "탐방 신청 안내" },
@@ -240,10 +240,10 @@ GUIDES.yangnim = {
       },
     },
     {
-      q: { en: "What is the old holly tree?", ko: "오래된 호랑가시나무는 어디에 있나요?" },
+      q: { en: "What is the old holly tree?", ko: "오래된 호랑가시나무는 어떤 나무인가요?" },
       a: {
         en: "It is a rare holly tree near Missionary Wilson’s House, about 6 meters tall and around 400 years old. Its red berries stay bright even in winter.",
-        ko: "우일선 선교사 사택 가까이에 있습니다. 높이 6m쯤, 나이는 400년쯤 되는 보기 드문 나무입니다. 붉은 열매가 한겨울에도 선명합니다.",
+        ko: "우일선 선교사 사택 가까이에 있는 보기 드문 나무입니다. 높이는 6m쯤, 나이는 400년쯤 됩니다. 붉은 열매가 한겨울에도 선명합니다.",
       },
     },
     {

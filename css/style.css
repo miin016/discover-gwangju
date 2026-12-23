@@ -91,6 +91,7 @@ main:focus { outline: none; }
 
 .site-name {
   margin-right: auto;
+  padding-block: 0.7rem;
   font: 600 1.375rem/1 var(--display);
   letter-spacing: -0.02em;
   color: var(--red);
@@ -635,9 +636,23 @@ img.place-photo { height: auto; object-fit: cover; }
   .stop-text { margin-top: 0.9rem; }
   .stop.has-no-photo .stop-text { margin-top: 0; }
   .course-tip { padding-left: 3.25rem; }
-  .map-label { font-size: 0.6875rem; }
+  .map-label { font-size: 0.75rem; }
+  .map-guide, .map-ways > * { display: inline-flex; align-items: center; min-height: 2.75rem; }
+  .map-guide { margin-top: 0; }
+  .map-ways { margin-top: 0; column-gap: 1.1rem; }
   .taxi-list, .food-more, .phone-list, .plan-list { grid-template-columns: 1fr; }
   .map-pin { width: 1.6rem; height: 1.6rem; border-width: 1px; font-size: 0.875rem; }
+}
+
+/* 폭이 좁은 휴대폰에서 상단 메뉴가 화면 밖으로 나가지 않게 합니다 */
+@media (max-width: 23rem) {
+  .header-row { gap: 0.5rem; }
+}
+@media (max-width: 22rem) {
+  .site-name { font-size: 0.9375rem; }
+  .language button { padding: 0 0.35rem; }
+  .page-head h1 { font-size: 2.1rem; }
+  .map-label { font-size: 0.6875rem; }
 }
 
 @media (prefers-reduced-motion: reduce) {
