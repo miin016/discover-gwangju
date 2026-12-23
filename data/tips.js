@@ -271,6 +271,7 @@ const GOOD_TO_KNOW = [
 const TIPS_SOURCES = [
   ["Korea.kr: KTX and SRT become one service (Korean)", "대한민국 정책브리핑: KTX·SRT 통합 운행", "https://www.korea.kr/news/policyNewsView.do?newsId=148970889"],
   ["KORAIL for foreign visitors", "코레일 외국인 예매 누리집", "https://www.korail.com/global/eng/main"],
+  ["KOBUS: express bus timetable and travel time (Korean)", "고속버스통합예매: 시간표와 소요 시간", "https://www.kobus.co.kr/oprninf/alcninqr/oprnAlcnPage.do"],
   ["Gwangju metro: fares", "광주교통공사: 운임", "https://www.grtc.co.kr/subwayeng/contents/fareSystem"],
   ["Gwangju metro: first and last trains (Korean)", "광주교통공사: 열차시각표", "https://www.grtc.co.kr/subway/contents/directionOfSotae"],
   ["Gwangju bus: fares and transfers (Korean)", "전남광주통합특별시 버스정보: 요금과 환승", "https://bus.jeonnam-gwangju.go.kr/guide/trafficfare/trafficFare"],

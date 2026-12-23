@@ -219,8 +219,8 @@ GUIDES["may18-square"] = {
     {
       name: { en: "May 18 Archives", ko: "5·18민주화운동기록관" },
       text: {
-        en: "A free museum at 221 Geumnam-ro that keeps the records listed by UNESCO. It stands on the street where citizens marched in May 1980. Open 9 a.m. to 6 p.m., closed Mondays.",
-        ko: "유네스코 세계기록유산에 오른 기록물을 보관하는 무료 전시관입니다. 주소는 금남로 221이고, 1980년 5월 시민들이 행진한 거리에 있습니다. 09:00~18:00, 월요일 휴관",
+        en: "A free museum at 221 Geumnam-ro that keeps the records listed by UNESCO. It stands on the street where citizens marched in May 1980. Open 9 a.m. to 6 p.m. Closed on Mondays, January 1, Lunar New Year’s Day (Seollal), and Chuseok Day. If a Monday is a public holiday, it may close on the next day instead, so call 062-613-8204 to check.",
+        ko: "유네스코 세계기록유산에 오른 기록물을 보관하는 무료 전시관입니다. 주소는 금남로 221이고, 1980년 5월 시민들이 행진한 거리에 있습니다. 09:00~18:00에 열고, 매주 월요일과 1월 1일, 설날·추석 당일에 쉽니다. 월요일이 공휴일이면 다음 날 쉴 수 있으니 062-613-8204로 확인하세요.",
       },
       photo: {
         src: "images/may18-archives.jpg",
@@ -287,10 +287,13 @@ GUIDES["may18-square"] = {
   sources: [
     ["May 18 Democratic Uprising Archives: historic sites (Korean)", "5·18민주화운동기록관: 5·18사적지", "https://www.518archives.go.kr/dcma/DcmaPageLink.do?link=1040000&baseMenuNo=1000000"],
     ["May 18 Democratic Uprising Archives: chronology (Korean)", "5·18민주화운동기록관: 5·18민주화운동 경과", "https://www.518archives.go.kr/dcma/DcmaPageLink.do?link=1010000&baseMenuNo=1000000"],
+    ["166 civilian deaths: 2024 final report of the May 18 truth commission, reported by Yonhap News (Korean)", "민간인 사망 166명: 5·18민주화운동 진상규명조사위원회 2024년 종합보고서(연합뉴스 보도)", "https://www.yna.co.kr/view/AKR20240624121151004"],
+    ["Causes of the 166 deaths: the commission’s 2024 detailed reports, reported by Yonhap News (Korean)", "166명의 사망 원인: 같은 위원회 2024년 개별 보고서(연합뉴스 보도)", "https://www.yna.co.kr/view/AKR20240301036700054"],
     ["Former Provincial Office: visitor information (Korean)", "옛전남도청복원추진단: 관람 안내", "https://518history.go.kr/webContents/page005.do"],
     ["Former Provincial Office: permanent exhibitions (Korean)", "옛전남도청복원추진단: 상설전시", "https://518history.go.kr/webContents/page006.do?tab=1"],
     ["Former Provincial Office: Sangmugwan (Korean)", "옛전남도청복원추진단: 상무관", "https://518history.go.kr/webContents/page006.do?tab=6"],
     ["UNESCO Memory of the World: May 18 archives", "유네스코 세계기록유산: 5·18민주화운동 기록물", "https://www.unesco.org/en/memory-world/human-rights-documentary-heritage-1980-archives-may-18th-democratic-uprising-against-military-regime"],
+    ["May 18 Democratic Uprising Archives: visitor information (Korean)", "5·18민주화운동기록관: 이용안내", "https://www.518archives.go.kr/dcma/DcmaPageLink.do?baseMenuNo=5060000&link=5060100"],
     ["VisitKorea: May 18 Archives (Korean)", "한국관광공사: 5·18민주화운동기록관", "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=95c89ec7-bed2-4d33-932e-079f5b89b504"],
     ["Gwangju City press release: Democracy Bell, 2025 (Korean file)", "광주광역시 보도자료: 민주의 종 타종, 2025(파일)", "https://www.gwangju.go.kr/fileDownload.do?fileSe=BB&fileKey=BD_0000000027%7C19889&fileSn=1&boardId=BD_0000000027&seq=19889"],
     ["Ministry of Culture: former Provincial Office reopening (Korean)", "문화체육관광부: 옛 전남도청 정식 개관", "https://www.mcst.go.kr/site/s_notice/press/pressView.jsp?pSeq=22436"],
