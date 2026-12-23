@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Place guide: Discover Gwangju</title>
+  <!-- 검색 결과에 나오지 않게 합니다. 검색되게 하려면 아래 한 줄을 지웁니다 -->
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="History, a 30-second introduction, a full guide, things to see, and visitor information for places in Gwangju, Korea.">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hahmlet:wght@500;600&family=IBM+Plex+Sans+KR:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<!-- 관광지 5곳이 함께 쓰는 상세 페이지입니다. 주소 끝에 ?id=acc 처럼 적어서 엽니다. -->
+<body data-parent="explore" data-title="placePageTitle">
+  <a class="skip-link" href="#main" data-text="skipToContent"></a>
+  <header id="site-header" class="site-header"></header>
+
+  <main id="main" tabindex="-1">
+    <!-- js/place.js 가 이 안을 채웁니다 -->
+    <div id="place-page"></div>
+  </main>
+
+  <div class="beam"></div>
+  <footer id="site-footer" class="site-footer"></footer>
+
+  <noscript>Please turn on JavaScript to read this page.</noscript>
+
+  <script src="data/ui-text.js"></script>
+  <script src="data/places.js"></script>
+  <!-- 새 상세 안내를 쓰면 아래에 한 줄씩 더합니다 -->
+  <script src="data/guides/may18-square.js"></script>
+  <script src="data/guides/acc.js"></script>
+  <script src="data/guides/yangnim.js"></script>
+  <script src="data/guides/mudeungsan.js"></script>
+  <script src="data/guides/jeonil245.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/place.js"></script>
+</body>
+</html>

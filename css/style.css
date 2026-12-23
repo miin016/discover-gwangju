@@ -1,0 +1,646 @@
+/* Discover Gwangju 디자인 파일
+   단청에 쓰는 전통 색을 씁니다. 색을 바꾸고 싶으면 아래 :root 의 값만 고치면 됩니다.
+   (단청 무늬 그림의 색은 images 폴더의 dancheong-*.svg, lotus-*.svg 안에 있습니다) */
+
+:root {
+  --ivory: #fff8ea;      /* 분: 바탕 */
+  --ink: #241a16;        /* 먹: 글자 */
+  --muted: #6b5a50;      /* 옅은 글자 */
+  --line: #e2d2b4;       /* 얇은 선 */
+  --red: #b9301c;        /* 주홍: 버튼, 강조 */
+  --rust: #6b2418;       /* 석간주: 맨 아래, 기둥 색 */
+  --green: #14513f;      /* 뇌록: 광주 소개 바탕 */
+  --yellow: #ffd061;     /* 황: 현판 글자 */
+
+  --display: "Hahmlet", "Batang", Georgia, serif;
+  --body: "IBM Plex Sans KR", "Malgun Gothic", "Segoe UI", sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 4.25rem;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--ivory);
+  color: var(--ink);
+  font: 400 1.0625rem/1.65 var(--body);
+}
+
+:lang(ko) { word-break: keep-all; }
+
+h1, h2, h3, p, ul { margin: 0; }
+ul { padding: 0; list-style: none; }
+img { display: block; max-width: 100%; }
+a { color: inherit; }
+
+h1, h2, h3 {
+  font-family: var(--display);
+  font-weight: 600;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+
+h2 { font-size: clamp(2rem, 1.4rem + 2.2vw, 3.1rem); }
+
+:focus-visible { outline: 3px solid var(--red); outline-offset: 3px; }
+main:focus { outline: none; }
+
+.wrap {
+  width: min(100% - 2.5rem, 74rem);
+  margin-inline: auto;
+}
+
+.skip-link {
+  position: absolute;
+  left: 1rem;
+  top: -4rem;
+  z-index: 30;
+  padding: 0.6rem 1rem;
+  background: var(--red);
+  color: #fff;
+}
+.skip-link:focus { top: 0.75rem; }
+
+/* 단청 들보 띠: 구역 사이를 나누는 무늬 */
+.beam {
+  height: 58px;
+  background: url("../images/dancheong-beam.svg") 50% 0 / auto 100% repeat-x;
+}
+
+/* ---------- 상단 메뉴 ---------- */
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background: var(--ivory);
+}
+
+.header-row {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  min-height: 4.25rem;
+}
+
+.site-name {
+  margin-right: auto;
+  font: 600 1.375rem/1 var(--display);
+  letter-spacing: -0.02em;
+  color: var(--red);
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.menu { display: flex; gap: 0.25rem; }
+
+.menu-item {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.4rem;
+  padding: 0.65rem 0.7rem;
+  border: 0;
+  background: none;
+  color: var(--ink);
+  font: 500 1rem/1.2 var(--body);
+  text-decoration: none;
+  white-space: nowrap;
+  cursor: pointer;
+}
+.menu-item:hover { color: var(--red); }
+.menu-item[aria-current] { box-shadow: inset 0 -3px var(--red); }
+.menu-item.is-soon { color: var(--muted); }
+.menu-item.is-soon:hover { color: var(--red); }
+.menu-item small { font-size: 0.75rem; font-weight: 400; }
+
+.language { display: flex; border: 1px solid var(--green); }
+.language button {
+  min-height: 2.25rem;
+  padding: 0 0.75rem;
+  border: 0;
+  background: none;
+  color: var(--green);
+  font: 500 0.9rem/1 var(--body);
+  white-space: nowrap;
+  cursor: pointer;
+}
+.language button[aria-pressed="true"] { background: var(--green); color: var(--ivory); }
+
+.menu-toggle {
+  display: none;
+  min-height: 2.75rem;
+  padding: 0 0.25rem;
+  border: 0;
+  background: none;
+  color: var(--ink);
+  font: 600 1rem/1 var(--body);
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+/* ---------- 첫 화면 ---------- */
+
+.hero {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  min-height: clamp(40rem, calc(100vh - 4.25rem - 58px), 56rem);
+  padding: 16.5rem 1.25rem 3.5rem;
+  overflow: hidden;
+  background: var(--rust);
+}
+
+.hero-image {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 12%;
+}
+
+/* 처마 끝 서까래 무늬 */
+.hero-eave {
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 132px;
+  background: url("../images/dancheong-eave.svg") 50% 0 / auto 100% repeat-x;
+  filter: drop-shadow(0 6px 8px rgb(0 0 0 / 0.45));
+}
+
+/* 현판(건물에 거는 이름판) 모양의 제목 */
+.signboard {
+  position: relative;
+  width: min(100%, 47rem);
+  border: 38px solid #1f1613;
+  border-image: url("../images/dancheong-frame.svg") 48 / 38px round;
+  padding: 1.5rem 2rem 1.75rem;
+  background: #1f1613;
+  color: var(--ivory);
+  text-align: center;
+  box-shadow: 0 14px 34px rgb(0 0 0 / 0.45);
+}
+
+.signboard h1 {
+  font-size: clamp(2.1rem, 1.2rem + 3.1vw, 3.75rem);
+  line-height: 1.06;
+  color: var(--yellow);
+}
+.signboard h1:lang(ko), :lang(ko) .signboard h1 { line-height: 1.2; }
+
+.signboard p { max-width: 33rem; margin: 0.9rem auto 1.4rem; }
+
+.button {
+  display: inline-block;
+  padding: 0.9rem 1.6rem;
+  background: var(--red);
+  color: #fff;
+  font-weight: 600;
+  line-height: 1.2;
+  text-decoration: none;
+}
+.button:hover { background: var(--yellow); color: var(--ink); }
+.hero :focus-visible { outline-color: #fff; }
+
+.hero-caption {
+  position: absolute;
+  inset: auto 0 0.75rem 0;
+  width: fit-content;
+  max-width: calc(100% - 2rem);
+  margin-inline: auto;
+  padding: 0.25rem 0.7rem;
+  background: rgb(31 22 19 / 0.88);
+  color: var(--ivory);
+  font-size: 0.875rem;
+  line-height: 1.4;
+  text-align: center;
+}
+
+/* ---------- 광주 소개 ---------- */
+
+.about { background: var(--green); color: var(--ivory); }
+
+.about-row {
+  display: grid;
+  grid-template-columns: 5fr 7fr;
+  gap: 2.5rem 5rem;
+  padding-block: clamp(3.5rem, 7vw, 6rem);
+}
+
+.about h2 { color: var(--yellow); }
+.about-intro p { max-width: 26rem; margin-top: 1.25rem; font-size: 1.125rem; }
+
+.facts { display: grid; gap: 2.25rem; }
+.fact { display: grid; grid-template-columns: 4.5rem 1fr; gap: 1.5rem; }
+.fact h3 { font-size: 1.5rem; }
+.fact p { max-width: 34rem; margin-top: 0.4rem; }
+
+/* ---------- 추천 관광지 ---------- */
+
+.places { padding-block: clamp(3.5rem, 7vw, 6rem); }
+.places h2 { color: var(--red); }
+.places-intro { margin-top: 0.75rem; font-size: 1.125rem; }
+
+.place-list {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 3rem 1.75rem;
+  margin-top: 2.5rem;
+}
+.place { grid-column: span 2; }
+.place:nth-child(-n + 2) { grid-column: span 3; }
+
+.place-photo {
+  display: flex;
+  align-items: flex-end;
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  background: var(--place-color, var(--rust));
+  color: #fff;
+  font-size: 0.875rem;
+}
+div.place-photo { padding: 0.9rem 1rem; }
+img.place-photo { height: auto; object-fit: cover; }
+
+.place h3 { margin-top: 1.1rem; font-size: 1.5rem; }
+.place p { max-width: 36rem; margin-top: 0.6rem; }
+.place .place-more { display: inline-block; margin-top: 0.75rem; font-weight: 500; color: var(--red); text-underline-offset: 0.2em; }
+
+/* ---------- 안쪽 페이지의 제목 영역 ---------- */
+
+.page-head {
+  padding-block: calc(92px + 2.25rem) 2.75rem;
+  background:
+    url("../images/dancheong-eave.svg") 50% 0 / auto 92px repeat-x,
+    var(--rust);
+  color: var(--ivory);
+}
+.page-head h1 { font-size: clamp(2.4rem, 1.6rem + 3vw, 4rem); color: var(--yellow); }
+.page-head p { max-width: 38rem; margin-top: 1rem; font-size: 1.125rem; }
+.page-head :focus-visible { outline-color: #fff; }
+
+.jump-list { display: flex; flex-wrap: wrap; gap: 0.5rem 1.75rem; margin-top: 1.75rem; }
+.jump-list a {
+  display: inline-block;
+  padding-block: 0.4rem;
+  font-weight: 500;
+  text-decoration-color: var(--yellow);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.35em;
+}
+.jump-list a:hover { color: var(--yellow); }
+
+/* ---------- HOME: 소개 동영상 ---------- */
+
+.film { padding-top: clamp(3.5rem, 7vw, 6rem); }
+.film h2 { color: var(--red); }
+.film video { display: block; width: min(100%, calc((100vh - 15rem) * 16 / 9)); min-width: min(100%, 36rem); height: auto; aspect-ratio: 16 / 9; margin-top: 1.75rem; background: var(--rust); }
+
+/* ---------- HOME: 여행 계획 ---------- */
+
+.plan { padding-bottom: clamp(3.5rem, 7vw, 6rem); }
+.plan h2 { color: var(--red); }
+.plan-list { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem 1.75rem; margin-top: 2rem; }
+.plan-list li { padding-top: 1.25rem; border-top: 2px solid var(--ink); }
+.plan-list img { width: 3.5rem; height: 3.5rem; }
+.plan-list h3 { margin-top: 0.9rem; font-size: 1.5rem; }
+.plan-list p { margin-top: 0.4rem; }
+.plan-list a, .plan-more a { font-weight: 500; color: var(--red); text-underline-offset: 0.2em; }
+.plan-list a { display: inline-block; margin-top: 0.75rem; }
+.plan-more { max-width: 40rem; margin-top: 2.25rem; font-size: 1.125rem; }
+
+/* ---------- EXPLORE: 관광지 한 곳 ---------- */
+
+/* 바로 가기로 오면 상단 메뉴 바로 아래에 사진이 보이도록 위 여백만큼 당깁니다 */
+.spot { --space: clamp(3rem, 6vw, 5rem); padding-block: var(--space); scroll-margin-top: calc(1rem - var(--space)); }
+.spot + .spot { border-top: 1px solid var(--line); }
+
+.spot-photos { display: grid; grid-template-columns: 2fr 1fr; gap: 0.75rem; }
+.spot:nth-child(even) .spot-photos:not(.is-single) { grid-template-columns: 1fr 2fr; }
+.spot:nth-child(even) .spot-photos:not(.is-single) > :first-child { order: 2; }
+.spot-photos.is-single { grid-template-columns: 1fr; }
+.spot-photos .place-photo { aspect-ratio: auto; height: clamp(15rem, 38vw, 32rem); }
+
+.spot-text { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem 4.5rem; margin-top: 2rem; }
+
+.spot-theme { display: flex; align-items: center; gap: 0.6rem; font-weight: 500; }
+.spot-theme img { width: 2rem; height: 2rem; }
+.spot h2 { margin-top: 0.6rem; color: var(--red); }
+.spot-summary { max-width: 34rem; margin-top: 1rem; font-size: 1.125rem; }
+.spot-address { display: grid; max-width: 34rem; margin-top: 1.25rem; }
+.spot .button { margin-top: 1.5rem; }
+.spot-soon { margin-top: 1.25rem; font-size: 0.9375rem; font-weight: 500; color: var(--muted); }
+
+.spot h3 { font-size: 1.375rem; }
+.spot-highlights { margin: 0.5rem 0 0; }
+.spot-highlights div { padding-block: 0.9rem; border-bottom: 1px solid var(--line); }
+.spot-highlights div:last-child { border-bottom: 0; }
+.spot-highlights dt { font-weight: 600; }
+.spot-highlights dd { max-width: 34rem; margin: 0.15rem 0 0; }
+
+/* ---------- 관광지 상세 페이지 ---------- */
+
+.place-head .wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem 4rem; align-items: center; }
+.back-link { display: inline-block; margin-bottom: 0.75rem; font-weight: 500; text-underline-offset: 0.3em; }
+.back-link:hover { color: var(--yellow); }
+.place-figure { margin: 0; }
+.place-figure figcaption { margin-top: 0.6rem; font-size: 0.9375rem; }
+
+.guide-short, .guide-story, .guide-sights, .guide-faq, .guide-others { padding-block: clamp(3rem, 6vw, 5rem); }
+.guide-short h2, .guide-story h2, .guide-sights h2, .guide-faq h2, .guide-others h2 {
+  font-size: clamp(1.75rem, 1.3rem + 1.6vw, 2.5rem);
+  color: var(--red);
+}
+
+/* 위 여백이 없는 구역은 바로 가기로 왔을 때 제목이 메뉴에 붙지 않게 띄웁니다 */
+.guide-sights, .guide-faq, .guide-others { padding-top: 0; scroll-margin-top: 2rem; }
+.place-head + .guide-others { padding-top: clamp(3rem, 6vw, 5rem); }
+
+/* 30초 소개와 관람 정보 */
+.guide-short .wrap { display: grid; grid-template-columns: 7fr 5fr; gap: 3rem 5rem; }
+.guide-short video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; margin-top: 1.25rem; background: var(--rust); }
+.guide-short .script { margin-block: 1.25rem 1.5rem; }
+.guide-short .script-en { font-size: 1.25rem; }
+.visit h2 { font-size: 1.5rem; color: var(--ink); }
+.visit dl { margin: 0.75rem 0 1.25rem; border-top: 2px solid var(--ink); }
+.visit dl div { padding-block: 0.8rem; border-bottom: 1px solid var(--line); }
+.visit dt { font-weight: 600; }
+.visit dd { margin: 0.1rem 0 0; }
+.visit a, .faq-list a { font-weight: 500; color: var(--red); text-underline-offset: 0.2em; }
+
+/* 영어 글과 한국어 번역 */
+.script-row + .script-row { margin-top: 1.1rem; }
+.script-en { max-width: 38rem; }
+.script-ko { display: none; max-width: 36rem; margin-top: 0.4rem; color: var(--muted); }
+.is-translated .script-ko { display: block; }
+.translate-button {
+  min-height: 2.75rem;
+  padding: 0.5rem 1rem;
+  border: 1px solid var(--green);
+  background: none;
+  color: var(--green);
+  font: 500 1rem/1.3 var(--body);
+  cursor: pointer;
+}
+.translate-button:hover { background: var(--green); color: var(--ivory); }
+
+/* 역사: 연도순 */
+.timeline { margin: 0; padding: 0; list-style: none; }
+.timeline li { display: grid; grid-template-columns: 8.5rem 1fr; gap: 1.5rem; padding-block: 1rem; border-top: 1px solid rgb(255 248 234 / 0.3); }
+.timeline li:first-child { padding-top: 0; border-top: 0; }
+.timeline strong { font: 600 1.375rem/1.25 var(--display); color: var(--yellow); }
+
+/* 상세 해설 */
+.story-top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem 2rem; margin-bottom: 1.75rem; }
+.guide-story .script { font-size: 1.125rem; }
+.guide-story .is-translated .script-row { display: grid; grid-template-columns: 1fr 1fr; gap: 0 4rem; }
+.guide-story .script-ko { margin-top: 0; font-size: 1.0625rem; }
+
+/* 볼거리 */
+.sight-list { display: grid; grid-template-columns: 1fr 1fr; gap: 2.75rem 1.75rem; margin-top: 1.75rem; }
+.sight-list h3 { margin-top: 1rem; font-size: 1.5rem; }
+.sight-list p { max-width: 34rem; margin-top: 0.4rem; }
+/* 사진이 없는 볼거리: 사진 대신 층 번호를 크게 보여 줍니다 */
+.sight-mark {
+  padding-top: 1rem;
+  border-top: 2px solid var(--ink);
+  font: 600 clamp(2.5rem, 1.8rem + 2.4vw, 3.75rem)/1.1 var(--display);
+}
+
+/* 자주 묻는 질문 */
+.faq-list { display: grid; grid-template-columns: 1fr 1fr; gap: 0 4rem; margin: 1.25rem 0 0; }
+.faq-list > div { padding-block: 1.25rem; border-top: 1px solid var(--line); }
+.faq-list dt { font-size: 1.125rem; font-weight: 600; }
+.faq-list dd { max-width: 34rem; margin: 0.35rem 0 0; }
+.faq-list a { display: inline-block; margin-top: 0.35rem; }
+
+/* 다른 관광지 */
+.other-list { display: flex; flex-wrap: wrap; gap: 0.5rem 2rem; margin-top: 1rem; }
+.other-list a { display: inline-block; padding-block: 0.4rem; font-weight: 500; text-decoration-color: var(--red); text-underline-offset: 0.3em; }
+.other-list a:hover { color: var(--red); }
+
+/* ---------- 맨 아래 ---------- */
+
+.site-footer { padding-block: 3.25rem; background: var(--rust); color: var(--ivory); }
+.site-footer :focus-visible { outline-color: #fff; }
+.footer-row { display: grid; grid-template-columns: 4fr 5fr 4fr; gap: 2.5rem 3.5rem; }
+.footer-name { font: 600 1.5rem/1.2 var(--display); color: var(--yellow); }
+.footer-slogan { margin-top: 0.4rem; }
+.site-footer h2 { font-size: 1.125rem; letter-spacing: 0; }
+.source-list { margin-top: 0.75rem; font-size: 0.9375rem; }
+.source-list li { padding-block: 0.25rem; }
+.site-footer a { text-underline-offset: 0.2em; }
+.site-footer a:hover { color: var(--yellow); }
+.source-date { margin-top: 0.75rem; font-size: 0.9375rem; }
+
+/* ---------- "준비 중" 안내 ---------- */
+
+.notice {
+  position: fixed;
+  left: 50%;
+  bottom: 1.5rem;
+  z-index: 40;
+  width: max-content;
+  max-width: calc(100% - 2.5rem);
+  padding: 0.85rem 1.25rem;
+  background: var(--ink);
+  color: var(--ivory);
+  border: 2px solid var(--yellow);
+  transform: translateX(-50%);
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.2s, visibility 0.2s;
+}
+.notice.is-visible { opacity: 1; visibility: visible; }
+
+/* ---------- TRAVEL COURSE ---------- */
+
+.course { display: grid; grid-template-columns: 5fr 8fr; gap: 2.5rem 5rem; padding-block: clamp(3rem, 6vw, 5rem); }
+.course + .course { border-top: 1px solid var(--line); }
+
+/* 넓은 화면에서는 들르는 곳을 읽는 동안 코스 소개가 왼쪽에 머뭅니다 */
+.course-intro { position: sticky; top: 6rem; align-self: start; }
+.course-icon { width: 3rem; height: 3rem; }
+.course h2 { margin-top: 0.75rem; color: var(--course-color); }
+.course-summary { margin-top: 1rem; font-size: 1.125rem; }
+.course-facts { margin: 1.5rem 0 0; border-top: 2px solid var(--ink); }
+.course-facts div { display: grid; grid-template-columns: 6.5rem 1fr; gap: 1rem; padding-block: 0.75rem; border-bottom: 1px solid var(--line); }
+.course-facts dt { font-weight: 600; }
+.course-facts dd { margin: 0; }
+
+/* 들르는 곳: 왼쪽 선이 길, 숫자가 순서입니다 */
+.stop-list { margin: 0; padding: 0; list-style: none; counter-reset: stop; }
+.stop { position: relative; display: grid; grid-template-columns: 15rem 1fr; gap: 0 1.75rem; padding: 0 0 2rem 4rem; counter-increment: stop; }
+.stop::before {
+  content: counter(stop);
+  position: absolute;
+  left: 0;
+  top: 0;
+  z-index: 1;
+  display: grid;
+  place-items: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 50%;
+  background: var(--course-color);
+  color: #fff;
+  font: 600 1.125rem/1 var(--display);
+}
+.stop:not(:last-child)::after { content: ""; position: absolute; left: calc(1.25rem - 1.5px); top: 0; bottom: 0; width: 3px; background: var(--course-color); }
+.stop .place-photo { align-self: start; }
+.stop.has-no-photo .stop-text { grid-column: 1 / -1; }
+.stop h3 { font-size: 1.5rem; }
+.stop-text p { max-width: 34rem; margin-top: 0.5rem; }
+.stop-text .stop-stay { margin-top: 0.3rem; font-weight: 600; color: var(--course-color); }
+.stop-text a { display: inline-block; margin-top: 0.6rem; font-weight: 500; color: var(--red); text-underline-offset: 0.2em; }
+.stop-next { grid-column: 1 / -1; margin-top: 1.5rem; padding-top: 0.9rem; border-top: 1px dashed var(--course-color); color: var(--muted); }
+.course-tip { max-width: 40rem; padding: 1.25rem 0 0 4rem; }
+
+/* ---------- MAP ---------- */
+
+.map-section { display: grid; grid-template-columns: 7fr 5fr; gap: 2.5rem 4rem; align-items: start; padding-block: clamp(3rem, 6vw, 5rem); }
+.map-section + .map-section { border-top: 1px solid var(--line); }
+.map-section h2 { color: var(--red); }
+.map-text { margin-top: 0.75rem; font-size: 1.125rem; }
+.map-picture { position: relative; overflow: hidden; border: 1px solid var(--line); }
+.map-picture img { width: 100%; }
+.map-pin, .map-number { display: grid; place-items: center; width: 2.25rem; height: 2.25rem; border-radius: 50%; background: var(--red); color: #fff; font: 600 1.0625rem/1 var(--display); }
+.map-pin { position: absolute; z-index: 1; border: 2px solid #fff; text-decoration: none; transform: translate(-50%, -50%); }
+.map-pin:hover { background: var(--ink); }
+.map-label { position: absolute; padding: 0.1rem 0.4rem; background: rgb(255 248 234 / 0.9); font-size: 0.8125rem; font-weight: 500; line-height: 1.4; white-space: nowrap; transform: translate(-50%, -50%); }
+.map-label.is-right { transform: translate(0, -50%); }
+.map-label.is-left { transform: translate(-75%, 45%); }
+.map-list { margin-top: 1.25rem; border-top: 2px solid var(--ink); }
+.map-place { display: grid; grid-template-columns: 2.25rem 1fr; gap: 1rem; padding-block: 1.1rem; border-bottom: 1px solid var(--line); scroll-margin-top: 1.5rem; }
+.map-place:target .map-number { background: var(--ink); }
+.map-place h3 { font-size: 1.25rem; }
+.map-place p { margin-top: 0.25rem; }
+.map-place a { font-weight: 500; color: var(--red); text-underline-offset: 0.2em; }
+.map-guide { display: inline-block; margin-top: 0.4rem; }
+.map-ways { display: flex; flex-wrap: wrap; gap: 0.25rem 0.9rem; }
+
+/* ---------- TRAVEL TIPS ---------- */
+
+.tip-section { padding-block: clamp(3rem, 6vw, 5rem); }
+.tip-section + .tip-section, .phrases + .tip-section { padding-top: 0; scroll-margin-top: 2rem; }
+.tip-section h2 { color: var(--red); }
+.tip-intro { max-width: 36rem; margin-top: 0.75rem; font-size: 1.125rem; }
+
+.arrive-body { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem 4rem; align-items: start; margin-top: 1.75rem; }
+.tip-list { margin: 0; border-top: 2px solid var(--ink); }
+.tip-list > div { padding-block: 1.1rem; border-bottom: 1px solid var(--line); }
+.tip-list dt { font-size: 1.125rem; font-weight: 600; }
+.tip-list dd { margin: 0.3rem 0 0; }
+.tip-list a { font-weight: 500; color: var(--red); text-underline-offset: 0.2em; }
+
+.phrases { padding-block: clamp(3rem, 6vw, 5rem); margin-bottom: clamp(3rem, 6vw, 5rem); }
+.phrases h3 { font-size: 1.375rem; }
+.phrase-groups { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2.5rem 3rem; margin-top: 2rem; }
+.phrase-groups dl { margin: 0.75rem 0 0; }
+.phrase { display: grid; grid-template-columns: 1fr auto; gap: 0 1rem; padding-block: 0.9rem; border-top: 1px solid rgb(255 248 234 / 0.3); }
+.phrase dt { font-size: 1.25rem; font-weight: 600; color: var(--yellow); }
+.phrase dd { margin: 0; }
+.phrase dd span { display: block; }
+.phrase-sound { font-weight: 500; }
+.phrase-listen { display: none; grid-column: 2; grid-row: 1 / span 2; align-self: center; }
+.can-listen .phrase-listen { display: block; }
+.listen { min-height: 2.75rem; padding: 0 0.9rem; border: 1px solid var(--ivory); background: none; color: inherit; font: 500 0.9375rem/1 var(--body); cursor: pointer; }
+.listen:hover { background: var(--ivory); color: var(--green); }
+.phrases :focus-visible { outline-color: #fff; }
+.taxi-title { margin-top: 3rem; }
+.taxi-list { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-top: 1rem; }
+.taxi-list li { display: grid; padding: 1rem 1.25rem; background: var(--ivory); color: var(--ink); }
+.taxi-list strong { font: 600 1.625rem/1.3 var(--display); }
+.taxi-list small { margin-top: 0.35rem; font-size: 0.9375rem; color: var(--muted); }
+
+.food-korean { font-weight: 600; color: var(--muted); }
+.food-more { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem 1.75rem; margin-top: 2.75rem; }
+.food-more li { padding-top: 1rem; border-top: 2px solid var(--ink); }
+.food-more h3 { font-size: 1.375rem; }
+.food-more p { margin-top: 0.4rem; }
+
+.food-note { margin-top: 1.75rem; font-size: 0.9375rem; color: var(--muted); }
+
+.phone-list { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.75rem; margin-block: 1.75rem 2.5rem; }
+.phone-list .sight-mark { display: block; color: var(--red); text-decoration: none; }
+.phone-list h3 { margin-top: 0.4rem; font-size: 1.25rem; }
+.phone-list p { margin-top: 0.3rem; }
+
+/* ---------- 태블릿과 휴대폰 ---------- */
+
+@media (max-width: 62rem) {
+  .header-row { gap: 1rem; }
+  .menu-toggle { display: block; }
+  .menu {
+    display: none;
+    position: absolute;
+    inset: 100% 0 auto 0;
+    flex-direction: column;
+    gap: 0;
+    padding: 0.5rem 1.25rem 1.25rem;
+    background: var(--ivory);
+    border-bottom: 4px solid var(--red);
+  }
+  .menu.is-open { display: flex; }
+  .menu-item {
+    justify-content: space-between;
+    padding: 1rem 0.25rem;
+    border-bottom: 1px solid var(--line);
+    font-size: 1.125rem;
+  }
+  .menu-item[aria-current] { box-shadow: none; color: var(--red); font-weight: 600; }
+  .menu-item small { font-size: 0.875rem; }
+  .about-row { grid-template-columns: 1fr; }
+  .spot-text { gap: 2rem 2.5rem; }
+  .place-head .wrap, .guide-short .wrap, .course, .map-section, .arrive-body, .phrase-groups { grid-template-columns: 1fr; }
+  .course-intro { position: static; }
+  .guide-story .is-translated .script-row, .faq-list { column-gap: 2.5rem; }
+  .footer-row { grid-template-columns: 1fr 1fr; }
+  .footer-row > :first-child { grid-column: 1 / -1; }
+}
+
+@media (max-width: 44rem) {
+  .header-row { min-height: 3.75rem; }
+  .site-name { font-size: 1.0625rem; }
+  .language button { padding: 0 0.6rem; min-height: 2.5rem; }
+  .beam { height: 44px; }
+  .hero { min-height: 0; padding: 17rem 0.75rem 4.75rem; }
+  .hero-image { object-position: 50% 0; }
+  .hero-eave { height: 92px; }
+  .signboard { border-width: 24px; border-image-width: 24px; padding: 1.1rem 0.85rem 1.25rem; }
+  .fact { grid-template-columns: 3.5rem 1fr; gap: 1rem; }
+  .place, .place:nth-child(-n + 2) { grid-column: 1 / -1; }
+  .place-list { gap: 2.5rem; }
+  .footer-row { grid-template-columns: 1fr; }
+  .page-head { padding-top: calc(72px + 1.75rem); background-size: auto 72px, auto; }
+  .jump-list { flex-direction: column; gap: 0.25rem; }
+
+  .spot-photos { gap: 0.5rem; }
+  .spot-photos .place-photo { height: 56vw; }
+  .spot-text { grid-template-columns: 1fr; margin-top: 1.5rem; }
+  .guide-short .script-en { font-size: 1.125rem; }
+  .guide-story .is-translated .script-row, .sight-list, .faq-list { grid-template-columns: 1fr; }
+  .guide-story .script-ko { margin-top: 0.4rem; }
+  .timeline li { grid-template-columns: 1fr; gap: 0.25rem; }
+  .other-list { flex-direction: column; gap: 0.25rem; }
+  .stop { grid-template-columns: 1fr; padding-left: 3.25rem; }
+  .stop-text { margin-top: 0.9rem; }
+  .stop.has-no-photo .stop-text { margin-top: 0; }
+  .course-tip { padding-left: 3.25rem; }
+  .map-label { font-size: 0.6875rem; }
+  .taxi-list, .food-more, .phone-list, .plan-list { grid-template-columns: 1fr; }
+  .map-pin { width: 1.6rem; height: 1.6rem; border-width: 1px; font-size: 0.875rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .notice { transition: none; }
+}

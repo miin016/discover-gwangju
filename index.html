@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Discover Gwangju: Discover the Heart of Korea</title>
+  <!-- 검색 결과에 나오지 않게 합니다. 검색되게 하려면 아래 한 줄을 지웁니다 -->
+  <meta name="robots" content="noindex, nofollow">
+  <!-- 메신저에 링크를 보냈을 때 보이는 제목과 사진. 사이트 주소가 바뀌면 아래 주소도 바꿉니다 -->
+  <meta property="og:title" content="Discover Gwangju: Discover the Heart of Korea">
+  <meta property="og:description" content="A travel guide to Gwangju, Korea, for international visitors: history, art, culture, and nature.">
+  <meta property="og:image" content="https://miin016.github.io/discover-gwangju/images/video-poster.jpg">
+  <meta name="description" content="A travel guide to Gwangju, Korea, for international visitors: history, art, culture, and nature.">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hahmlet:wght@500;600&family=IBM+Plex+Sans+KR:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<!-- data-text="이름" 이 붙은 곳의 글은 data/ui-text.js 에서 가져옵니다. -->
+<body data-page="home" data-title="homeTitle">
+  <a class="skip-link" href="#main" data-text="skipToContent"></a>
+
+  <!-- 상단 메뉴는 js/common.js 가 채웁니다 (모든 페이지 공통) -->
+  <header id="site-header" class="site-header"></header>
+
+  <main id="main" tabindex="-1">
+    <!-- 첫 화면: 단청 처마 무늬 + 대표 사진 + 현판 -->
+    <section class="hero">
+      <!-- 대표 사진을 바꾸려면 아래 두 파일 이름을 바꿉니다 (위: 휴대폰용, 아래: PC용) -->
+      <picture>
+        <source media="(max-width: 44rem)" srcset="images/hero-jeungsimsa-mobile.jpg">
+        <img class="hero-image" src="images/hero-jeungsimsa.jpg" alt="" data-alt="heroAlt">
+      </picture>
+      <div class="hero-eave"></div>
+      <div class="signboard">
+        <h1 data-text="heroTitle"></h1>
+        <p data-text="heroText"></p>
+        <a class="button" href="#places" data-text="heroButton"></a>
+      </div>
+      <p class="hero-caption" data-text="heroCaption"></p>
+    </section>
+    <div class="beam"></div>
+
+    <!-- 광주 소개 -->
+    <section class="about">
+      <div class="wrap about-row">
+        <div class="about-intro">
+          <h2 data-text="aboutTitle"></h2>
+          <p data-text="aboutText"></p>
+        </div>
+        <div class="facts">
+          <div class="fact">
+            <img src="images/lotus-red.svg" alt="" width="72" height="72">
+            <div>
+              <h3 data-text="factHistoryTitle"></h3>
+              <p data-text="factHistoryText"></p>
+            </div>
+          </div>
+          <div class="fact">
+            <img src="images/lotus-gold.svg" alt="" width="72" height="72">
+            <div>
+              <h3 data-text="factArtTitle"></h3>
+              <p data-text="factArtText"></p>
+            </div>
+          </div>
+          <div class="fact">
+            <img src="images/lotus-green.svg" alt="" width="72" height="72">
+            <div>
+              <h3 data-text="factNatureTitle"></h3>
+              <p data-text="factNatureText"></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <div class="beam"></div>
+
+    <!-- 소개 동영상: 재생 단추를 눌러야 동영상을 내려받습니다 -->
+    <section class="film">
+      <div class="wrap">
+        <h2 data-text="filmTitle"></h2>
+        <p class="places-intro" data-text="filmText"></p>
+        <video controls playsinline preload="none" width="1280" height="720" poster="images/video-poster.jpg" data-label="filmLabel">
+          <source src="video/discover-gwangju-web.mp4" type="video/mp4">
+        </video>
+      </div>
+    </section>
+
+    <!-- 추천 관광지: 카드는 js/home.js 가 data/places.js 를 읽어 만듭니다 -->
+    <section id="places" class="places">
+      <div class="wrap">
+        <h2 data-text="placesTitle"></h2>
+        <p class="places-intro" data-text="placesText"></p>
+        <ul id="place-list" class="place-list"></ul>
+      </div>
+    </section>
+
+    <!-- 여행 계획: 코스 3개와 지도, 여행 정보로 가는 길 -->
+    <section class="plan">
+      <div class="wrap">
+        <h2 data-text="planTitle"></h2>
+        <p class="places-intro" data-text="planText"></p>
+        <ul id="plan-list" class="plan-list"></ul>
+        <p class="plan-more">
+          <a href="map.html" data-text="planMapLink"></a> &nbsp;·&nbsp;
+          <a href="tips.html" data-text="planTipsLink"></a>
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <!-- 맨 아래 영역도 js/common.js 가 채웁니다 -->
+  <div class="beam"></div>
+  <footer id="site-footer" class="site-footer"></footer>
+
+  <noscript>Please turn on JavaScript to read this page.</noscript>
+
+  <script src="data/ui-text.js"></script>
+  <script src="data/places.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>

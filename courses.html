@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Travel Course: Discover Gwangju</title>
+  <!-- 검색 결과에 나오지 않게 합니다. 검색되게 하려면 아래 한 줄을 지웁니다 -->
+  <meta name="robots" content="noindex, nofollow">
+  <!-- 메신저에 링크를 보냈을 때 보이는 제목과 사진. 사이트 주소가 바뀌면 아래 주소도 바꿉니다 -->
+  <meta property="og:title" content="Travel Course: Discover Gwangju">
+  <meta property="og:description" content="Three self-guided courses in Gwangju, Korea: the history of May 1980, art and old alleys, and a forest walk on Mudeungsan.">
+  <meta property="og:image" content="https://miin016.github.io/discover-gwangju/images/video-poster.jpg">
+  <meta name="description" content="Three self-guided courses in Gwangju, Korea: the history of May 1980, art and old alleys, and a forest walk on Mudeungsan.">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hahmlet:wght@500;600&family=IBM+Plex+Sans+KR:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<!-- data-text="이름" 이 붙은 곳의 글은 data/ui-text.js 에서 가져옵니다. -->
+<body data-page="courses" data-title="coursesPageTitle">
+  <a class="skip-link" href="#main" data-text="skipToContent"></a>
+  <header id="site-header" class="site-header"></header>
+
+  <main id="main" tabindex="-1">
+    <!-- 페이지 제목과 코스 바로 가기 -->
+    <section class="page-head">
+      <div class="wrap">
+        <h1 data-text="coursesTitle"></h1>
+        <p data-text="coursesText"></p>
+        <nav data-label="coursesJump">
+          <ul id="jump-list" class="jump-list"></ul>
+        </nav>
+      </div>
+    </section>
+
+    <!-- 코스 3개: js/courses.js 가 data/courses.js 를 읽어 만듭니다 -->
+    <div id="courses" class="wrap"></div>
+  </main>
+
+  <div class="beam"></div>
+  <footer id="site-footer" class="site-footer"></footer>
+
+  <noscript>Please turn on JavaScript to read this page.</noscript>
+
+  <script src="data/ui-text.js"></script>
+  <script src="data/places.js"></script>
+  <!-- 상세 안내의 사진을 코스에서 다시 쓰기 때문에 함께 불러옵니다 -->
+  <script src="data/guides/may18-square.js"></script>
+  <script src="data/guides/acc.js"></script>
+  <script src="data/guides/yangnim.js"></script>
+  <script src="data/guides/mudeungsan.js"></script>
+  <script src="data/guides/jeonil245.js"></script>
+  <script src="data/courses.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/courses.js"></script>
+</body>
+</html>
